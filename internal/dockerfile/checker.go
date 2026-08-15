@@ -106,7 +106,7 @@ func checkMultiStageBuild(lines []string) bool {
 			fromCount++
 		}
 	}
-	return fromCount > 2
+	return fromCount >= 2
 }
 
 func ParseDockerfile(path string) ([]string, error) {
